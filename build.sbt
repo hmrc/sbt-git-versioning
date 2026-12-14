@@ -3,11 +3,11 @@ lazy val project = Project("sbt-git-versioning", file("."))
     majorVersion     := 2,
     isPublicArtefact := true,
     sbtPlugin        := true,
-    scalaVersion     := "2.12.18",
+    scalaVersion     := "2.12.21",
     resolvers += Resolver.url("HMRC-open-artefacts-ivy2", url("https://open.artefacts.tax.service.gov.uk/ivy2"))(Resolver.ivyStylePatterns),
     libraryDependencies ++= Seq(
-      "uk.gov.hmrc" %% "release-versioning" % "0.20.0"
+      "uk.gov.hmrc" %% "release-versioning" % "0.21.0"
     )
   )
 
-addSbtPlugin("com.github.sbt" % "sbt-git" % "2.0.1")
+addSbtPlugin("com.github.sbt" % "sbt-git" % "3.0.0")
